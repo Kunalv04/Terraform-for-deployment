@@ -5,7 +5,7 @@ This repository provides a simple deployment setup for a MySQL-backed hotel book
 - SQL initialization and seed data
 - backup and restore scripts
 - Terraform infrastructure modules for development and production environments
-
+w
 ## Project Overview
 
 The repository is organized into three main areas:
